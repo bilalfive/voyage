@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: a248785ed38c4902af0caa9ecfb61eab
+timeCreated: 1610782914
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 1
+  characterPadding: 0
+  includeFontData: 1
+  fontName: "DroidSansMono"
+  fontNames:
+  - Droid Sans Mono
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 

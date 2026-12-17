@@ -1,0 +1,7 @@
+using System;
+
+public enum TOD_AmbientType
+{
+	None,
+	Color
+}

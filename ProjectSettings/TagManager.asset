@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - 
+  - 
+  - Car
+  - Body
+  - COG
+  - Dashboard
+  - Fixed_Camera_1
+  - Fixed_Camera_2
+  - Fixed_Camera_Driver_View
+  - MapCamera
+  - Trailer
+  - Truck
+  - segment
+  - segment_special
+  - water
+  - excludeTree
+  - TreeSurface
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Road
+  - Tunnel
+  - Terrain
+  - RocksInWater
+  - Mission Control
+  - Fences
+  - Bridge
+  - Reflection
+  - Wheel
+  - Tree
+  - SceneLimits
+  - Sky
+  - Car4
+  - Arrows
+  - Player
+  - Traffic
+  - Flare
+  - MissionNodes
+  - Flare_obstacle
+  - NoIteraction
+  - NGUI
+  - Noreflect
+  - Refract
+  - 
+  m_SortingLayers:
+  - name: "Default"
+    uniqueID: 0
+    locked: 0

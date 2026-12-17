@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: "gelik_body"
+  m_Shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 
+  m_EnableInstancingVariants: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Colormap:
+        m_Texture: {fileID: 2800000, guid: 4034284b20524d32ac9e441bb2bf5cc8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ReflectionForce:
+        m_Texture: {fileID: 2800000, guid: bcc19fb6356044458df8432313d88dd5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _DecalColoring: 0
+    - _EmissionLM: 0
+    - _Shininess: 0.3892529
+    - _Sparkle: 0.001
+    m_Colors:
+    - _Color: {r: 0, g: 0, b: 0, a: 0}
+    - _HighlightColor: {r: 1, g: 0.6413792, b: 0, a: 1}
+    - _HighlightColor2: {r: 0.9485294, g: 0, b: 0, a: 1}
+    - _HighlightColor3: {r: 0.4338235, g: 0, b: 0, a: 1}
+    - _ReflectColor: {r: 0.3637647, g: 0.3665883, b: 0.3811765, a: 1}
+    - _SpecColor: {r: 0.1766227, g: 0.1518166, b: 0.1985294, a: 1}
+    - _SpecularColor: {r: 0.2941176, g: 0.06055364, b: 0.06055364, a: 1}

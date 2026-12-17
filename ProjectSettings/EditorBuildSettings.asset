@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/scenes/loader.unity
+    guid: e5277356635242048827051611eeca62
+  - enabled: 1
+    path: Assets/scenes/garage.unity
+    guid: b2c61a1028680f0499e92da45de464a7
+  - enabled: 1
+    path: Assets/scenes/map.unity
+    guid: 6c3eaf66a665c8e4eb11a6f94c244a7b
+  - enabled: 1
+    path: Assets/scenes/way1.unity
+    guid: 09f325006e5710841a4884043cd8babb
+  - enabled: 1
+    path: Assets/scenes/way2.unity
+    guid: 608fc3ffad730c642bb82298fa77d217
+  - enabled: 1
+    path: Assets/scenes/way3.unity
+    guid: 54582e6258ac29e4286c291ec117b336
+  - enabled: 1
+    path: Assets/scenes/way4.unity
+    guid: 4f7fdf84254c2364e8c9f94bb316648a
+  - enabled: 1
+    path: Assets/scenes/way5.unity
+    guid: 97202e2bc2cb24e42ad61fff4341e0d3
+  - enabled: 1
+    path: Assets/scenes/way6.unity
+    guid: 1c647cc11c1dcc44e892604022700887
+  - enabled: 1
+    path: Assets/scenes/way7.unity
+    guid: 6a175428971b8ca40b92983bbfeba526
+  - enabled: 0
+    path: 
+    guid: 8fdfe6d0dd2d2ce46a170953e8d60555
+  - enabled: 1
+    path: Assets/scenes/way8.unity
+    guid: 1176970500ad6e94d839fcf796d4f8cf
+  - enabled: 1
+    path: 
+    guid: 8fdfe6d0dd2d2ce46a170953e8d60555
+  - enabled: 1
+    path: Assets/scenes/way10.unity
+    guid: 334733f2e24306a469ddee11dabeb377
+  - enabled: 1
+    path: Assets/scenes/way11.unity
+    guid: dfc878a1d916e654ebd2fda1c23f06bc
+  - enabled: 1
+    path: Assets/scenes/way12.unity
+    guid: a3d768e29cece714c87a77fc81858ec7
+  - enabled: 1
+    path: Assets/scenes/way13.unity
+    guid: 99f96540c4d41374ea120be816d9b015
+  - enabled: 1
+    path: Assets/scenes/polygon.unity
+    guid: ba011bf31d6818c45adc1c88e714de2a
+  - enabled: 1
+    path: Assets/scenes/dynamometer.unity
+    guid: 50722047e92d32746be67c0cdc5be5ad
+  - enabled: 1
+    path: Assets/scenes/way14.unity
+    guid: b5e94e8d14cfcb846b5fd980c0f47cde
+  - enabled: 1
+    path: Assets/scenes/way15.unity
+    guid: 76ce4272b2332eb42aad5ec8049cbab3
+  - enabled: 1
+    path: Assets/scenes/way16.unity
+    guid: 3d8b164d167d46f4f98bebd214fb2830
+  - enabled: 1
+    path: Assets/scenes/way17.unity
+    guid: dbdb0d3577f090c44b1ae3db6b92aca7
+  - enabled: 1
+    path: Assets/scenes/factory.unity
+    guid: 15e2668a65724934d940601b1014becd
+  - enabled: 1
+    path: Assets/scenes/crymea.unity
+    guid: fa23f9e77c3018742bdea22de25c1664

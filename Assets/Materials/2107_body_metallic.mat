@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: "2107_body_metallic"
+  m_Shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+  m_ShaderKeywords: 
+  m_LightmapFlags: 
+  m_EnableInstancingVariants: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Colormap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ReflectionForce:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SparkleTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Floats:
+    - _Sparkle: 0.01
+    m_Colors:
+    - _BackColor: {r: 0, g: 1, b: 0.08965516, a: 0.5019608}
+    - _Color: {r: 0.3516735, g: 0.5367647, b: 0, a: 1}
+    - _HighlightColor: {r: 0.2087388, g: 0.360323, b: 0, a: 1}
+    - _HighlightColor2: {r: 0.1843137, g: 0.1960784, b: 0.5882353, a: 1}
+    - _HighlightColor3: {r: 0.5035049, g: 0.1608996, b: 0.6838235, a: 1}
+    - _ReflectColor: {r: 0.4411765, g: 0.4422145, b: 0.4557094, a: 1}
+    - _SpecColor: {r: 0, g: 0.1211995, b: 0.003375625, a: 1}
+    - _SpecularColor: {r: 0, g: 0.0218283, b: 0.2513408, a: 1}

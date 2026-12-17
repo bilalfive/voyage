@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 5b01bae2a6f146f5846ede03c4222515
+timeCreated: 1610782950
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 48
+  forceTextureCase: -2
+  characterSpacing: 1
+  characterPadding: 0
+  includeFontData: 1
+  fontName: "LCD"
+  fontNames:
+  - LCD
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 

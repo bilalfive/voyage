@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: ae8adca704bd47ae91138c01916b9acb
+timeCreated: 1610783049
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 47
+  forceTextureCase: -2
+  characterSpacing: 1
+  characterPadding: 0
+  includeFontData: 1
+  fontName: "Micra Bold_0"
+  fontNames:
+  - Micra
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 
